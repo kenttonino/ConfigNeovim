@@ -113,8 +113,10 @@ fc-list | grep "3270"
 | `:noh` | `Remove the highlights.` |
 | `F1` | `Open a new tab with terminal.` |
 | `F2` | `Escape the insert mode of terminal.` |
-| `F3` | `Open terminal in horizontal split` |
-| `F5` | `Restart the LSP.` |
+| `F3` | `Sync current file with nerdtree.` |
+| `F4` | `Open terminal on the bottom.` |
+| `F5` | `Open terminal on the right side` |
+| `F6` | `Restart the LSP.` |
 | `F9` | `Close the current tab or window.` |
 | `/<word> -> Enter -> n` | `This will allow to search the word and jump to the next same word.` |
 | `:wqa` | `Close all open tabs.` |

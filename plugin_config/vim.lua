@@ -40,6 +40,12 @@ vim.api.nvim_set_keymap("n", "gd", "<cmd>lua vim.lsp.buf.definition()<CR>", { no
 -- Open an horizontal bash split at the bottom.
 vim.api.nvim_set_keymap("n", "<F4>", ":belowright split | terminal<CR>", { noremap = true, silent = true })
 
+-- Open an horizontal bash split at the bottom.
+vim.api.nvim_set_keymap("n", "<F5>", ":vertical botright term<CR>", { noremap = true, silent = true })
+
+-- Refresh the window.
+vim.api.nvim_set_keymap("n", "<F6>", ":e<CR>", { noremap = true, silent = true })
+
 -- New tabe terminal.
 vim.api.nvim_set_keymap("n", "<F1>", ":tabnew | terminal<CR>", { noremap = true, silent = true })
 
@@ -56,9 +62,6 @@ vim.opt.clipboard:append("unnamedplus")
 
 -- Show the error message in multiple line.
 vim.api.nvim_set_keymap("n", "gl", "<cmd>lua vim.diagnostic.open_float()<CR>", { noremap = true, silent = true })
-
--- Refresh the window.
-vim.api.nvim_set_keymap("n", "<F5>", ":e<CR>", { noremap = true, silent = true })
 
 -- Show absolute line number on the current line.
 vim.opt.number = true
